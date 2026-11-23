@@ -2,11 +2,14 @@
 
 ## Vorbereitung (am Abend vorher / 15 Min. vor dem Vortrag)
 
-- [ ] VS Code öffnen, mit GitHub-Account angemeldet, Copilot-Symbol unten rechts aktiv
+- [ ] IntelliJ IDEA (Ultimate) öffnen, Plugin „GitHub Copilot“ installiert, mit GitHub angemeldet
+      (Copilot-Symbol unten rechts aktiv)
 - [ ] Repo geklont, `npm install` ausgeführt, `npm test` grün
-- [ ] `npm run dev` läuft in einem Terminal, Browser-Tab mit http://localhost:5173 offen
-- [ ] Schriftgröße in VS Code auf ~20 (Strg/Cmd + `+`), Theme „GitHub Dark“
-- [ ] Copilot Chat in der Seitenleiste geöffnet, Modus **Agent** ausgewählt
+- [ ] `npm run dev` läuft im IntelliJ-Terminal (Alt+F12 / ⌥F12), Browser-Tab mit http://localhost:5173 offen
+- [ ] Präsentationsmodus: View → Appearance → Enter Presentation Mode
+      (oder Settings → Editor → Font auf ~20), dunkles Theme (z. B. „Dark“)
+- [ ] Copilot Chat über das Copilot-Symbol in der rechten Seitenleiste geöffnet,
+      oben im Chat den Modus **Agent** ausgewählt
 - [ ] **Cloud Agent:** Das Issue aus Schritt 3 am Vortag anlegen und Copilot zuweisen,
       damit der Pull Request schon fertig ist (dauert einige Minuten)
 - [ ] Benachrichtigungen aus, Do-not-Disturb an
@@ -24,7 +27,7 @@
 
 1. Kurz `.github/copilot-instructions.md` zeigen: *„Das sind unsere Komponenten-Konventionen.
    Copilot liest sie bei jeder Anfrage automatisch mit.“*
-2. Im Chat (Modus **Agent**) eingeben – oder `/new-component` nutzen:
+2. Im Copilot Chat von IntelliJ (Modus **Agent**) eingeben:
 
    > Erstelle eine RatingStars-Komponente, die eine Bewertung von 0 bis 5 als Sterne anzeigt
    > (halbe Sterne erlaubt, barrierefrei mit aria-label wie „4,5 von 5 Sternen“).
@@ -32,7 +35,8 @@
 
 3. Zeigen, wie der Agent **mehrere Dateien** anlegt (Ordner, CSS, Test, index.ts) und
    `npm test` ausführt.
-4. **Keep** klicken, Browser zeigen: Sterne erscheinen auf den Produktkarten.
+4. Änderungen im Chat übernehmen (Accept/Keep), Browser zeigen: Sterne erscheinen
+   auf den Produktkarten.
 5. Sagen: *„Ich habe nicht beschrieben, wie die Ordnerstruktur aussieht oder dass BEM
    verwendet wird – das kam aus den Instructions.“*
 

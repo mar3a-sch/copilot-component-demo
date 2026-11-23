@@ -9,6 +9,8 @@ Agent Mode bis zum Cloud Agent, der selbstständig einen Pull Request öffnet.
 
 ## Starten
 
+In IntelliJ IDEA: **File → Open…** → diesen Ordner wählen, dann im Terminal:
+
 ```bash
 npm install
 npm run dev     # App auf http://localhost:5173
