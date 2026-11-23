@@ -1,0 +1,5 @@
+.product-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.product-card__name { font-size: 1.1rem; margin: 0; }
+.product-card__description { color: var(--muted); margin: 0; flex: 1; }
+.product-card__footer { display: flex; justify-content: space-between; align-items: center; }
+.product-card__price { font-weight: 700; font-size: 1.1rem; }
